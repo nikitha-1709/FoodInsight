@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodInsight | Food Delivery Analytics</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                🍔 FoodInsight
+            </div>
+
+            <nav>
+                <a href="#" class="active">📊 Dashboard</a>
+                <a href="#cuisine">🍽️ Cuisine Analysis</a>
+                <a href="#restaurants">🏪 Restaurants</a>
+                <a href="#delivery">🚚 Delivery Analysis</a>
+                <a href="#ratings">⭐ Ratings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                Food Delivery Data Analysis
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Food Delivery Dashboard</h1>
+                    <p>Analyze orders, revenue, cuisines and delivery performance.</p>
+                </div>
+
+                <div class="profile">
+                    <span>👩‍💻</span>
+                    <div>
+                        <strong>Admin</strong>
+                        <small>Data Analyst</small>
+                    </div>
+                </div>
+            </header>
+
+            <!-- KPI Cards -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">📦</div>
+                    <p>Total Orders</p>
+                    <h2 id="totalOrders">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon pink">💰</div>
+                    <p>Total Revenue</p>
+                    <h2 id="totalRevenue">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">🚚</div>
+                    <p>Average Delivery</p>
+                    <h2 id="avgDelivery">0 min</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">🍳</div>
+                    <p>Preparation Time</p>
+                    <h2 id="avgPreparation">0 min</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">⭐</div>
+                    <p>Average Rating</p>
+                    <h2 id="avgRating">0 / 5</h2>
+                </div>
+
+            </section>
+
+            <!-- Charts -->
+            <section class="charts-grid">
+
+                <div class="chart-card" id="cuisine">
+                    <h3>Orders by Cuisine</h3>
+                    <canvas id="cuisineChart"></canvas>
+                </div>
+
+                <div class="chart-card" id="delivery">
+                    <h3>Average Delivery Time</h3>
+                    <canvas id="deliveryChart"></canvas>
+                </div>
+
+                <div class="chart-card" id="ratings">
+                    <h3>Restaurant Rating Distribution</h3>
+                    <canvas id="ratingChart"></canvas>
+                </div>
+
+                <div class="chart-card" id="restaurants">
+                    <h3>Top Restaurants</h3>
+                    <canvas id="restaurantChart"></canvas>
+                </div>
+
+            </section>
+
+            <!-- Insights -->
+            <section class="insights-card">
+                <h3>💡 Key Insights</h3>
+
+                <ul id="insightsList">
+                    <li>Loading insights...</li>
+                </ul>
+            </section>
+
+            <footer>
+                FoodInsight | Food Delivery Data Analysis Project
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
