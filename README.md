@@ -149,7 +149,7 @@ This project was developed collaboratively by our team.
 ## 🔗 Project Links
 
 - **GitHub Repository:** https://github.com/nikitha-1709/FoodInsight
-- **Live Dashboard:** Add your Render URL here
+- **Live Dashboard:** https://foodinsight-xc1t.onrender.com
 
 ## 🎓 Conclusion
 
